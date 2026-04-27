@@ -10,6 +10,7 @@ dependencies = [
     "rich>=13.9",
     "pydantic>=2.9",
     "sse-starlette>=2.1",
+    "a2a-sdk>=1.0",
 ]
 
 [project.optional-dependencies]

@@ -262,6 +262,18 @@ python -m pytest tests/ -v
 | **Purpose** | Collaboration & delegation | Tool access & context |
 | **They're** | Complementary | Complementary |
 
+## 🔀 Branches
+
+| Branch | Description |
+|--------|-------------|
+| **master** | Hand-rolled protocol implementation (educational — every byte visible) |
+| **with-sdk** | Same agents/examples using the official `a2a-sdk` (production approach) |
+
+The `master` branch builds everything from scratch so you understand *how* A2A works.
+The `with-sdk` branch shows the production way using the official SDK.
+
+**Recommended:** Start with `master` to learn, then switch to `with-sdk` to see the SDK equivalent.
+
 ## 🔗 Resources
 
 - **Official Spec**: https://a2a-protocol.org/latest/specification/
