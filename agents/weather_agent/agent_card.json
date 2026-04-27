@@ -1,0 +1,38 @@
+{
+    "name": "Weather Agent",
+    "description": "Provides current weather data and forecasts for any location. Returns both text summaries and structured JSON data.",
+    "url": "http://127.0.0.1:8001",
+    "version": "1.0.0",
+    "capabilities": {
+        "streaming": false,
+        "pushNotifications": false,
+        "stateTransitionHistory": true
+    },
+    "skills": [
+        {
+            "id": "current-weather",
+            "name": "Current Weather",
+            "description": "Get the current weather conditions for a given city or coordinates",
+            "tags": ["weather", "current", "temperature", "conditions"],
+            "examples": [
+                "What's the weather in Colombo?",
+                "How hot is it in Tokyo right now?"
+            ]
+        },
+        {
+            "id": "forecast",
+            "name": "Weather Forecast",
+            "description": "Get a multi-day weather forecast for a location",
+            "tags": ["weather", "forecast", "prediction"],
+            "examples": [
+                "Give me the 5-day forecast for London",
+                "Will it rain in New York this week?"
+            ]
+        }
+    ],
+    "authentication": {
+        "schemes": ["none"]
+    },
+    "defaultInputModes": ["text"],
+    "defaultOutputModes": ["text", "application/json"]
+}

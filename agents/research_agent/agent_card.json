@@ -1,0 +1,36 @@
+{
+    "name": "Research Agent",
+    "description": "Performs research on topics and generates comprehensive reports. Supports long-running tasks with push notifications.",
+    "url": "http://127.0.0.1:8003",
+    "version": "1.0.0",
+    "capabilities": {
+        "streaming": true,
+        "pushNotifications": true,
+        "stateTransitionHistory": true
+    },
+    "skills": [
+        {
+            "id": "research",
+            "name": "Topic Research",
+            "description": "Research a topic and generate a comprehensive summary report",
+            "tags": ["research", "report", "summary", "analysis"],
+            "examples": [
+                "Research quantum computing applications",
+                "Give me a report on renewable energy trends",
+                "Analyze the current state of AI regulation"
+            ]
+        }
+    ],
+    "authentication": {
+        "schemes": ["none"]
+    },
+    "defaultInputModes": ["text"],
+    "defaultOutputModes": ["text", "application/json"],
+    "extensions": [
+        {
+            "uri": "https://example.com/a2a/extensions/research-priority",
+            "name": "Research Priority",
+            "description": "Allows clients to specify research depth: 'quick' or 'deep'"
+        }
+    ]
+}

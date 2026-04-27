@@ -1,0 +1,39 @@
+{
+    "name": "Math Agent",
+    "description": "Evaluates mathematical expressions and shows step-by-step computation. Supports streaming of intermediate results.",
+    "url": "http://127.0.0.1:8002",
+    "version": "1.0.0",
+    "capabilities": {
+        "streaming": true,
+        "pushNotifications": false,
+        "stateTransitionHistory": true
+    },
+    "skills": [
+        {
+            "id": "evaluate",
+            "name": "Evaluate Expression",
+            "description": "Evaluate a mathematical expression and return the result",
+            "tags": ["math", "calculate", "evaluate", "expression"],
+            "examples": [
+                "Calculate 2 + 3 * 4",
+                "What is sqrt(144)?",
+                "Evaluate (10^2 + 5) / 3"
+            ]
+        },
+        {
+            "id": "step-by-step",
+            "name": "Step-by-Step Solution",
+            "description": "Show a step-by-step breakdown of the computation",
+            "tags": ["math", "steps", "explanation", "walkthrough"],
+            "examples": [
+                "Show me how to solve 3 * (4 + 2)",
+                "Walk through (15 + 5) * 3 - 10"
+            ]
+        }
+    ],
+    "authentication": {
+        "schemes": ["none"]
+    },
+    "defaultInputModes": ["text"],
+    "defaultOutputModes": ["text"]
+}
